@@ -18,4 +18,5 @@
 - [Workflow and Python conventions](docs/workflow.md): review checkpoints, `.venv/`, and notebooks.
 - [Data and analysis conventions](docs/data_analysis.md): data handling, metric definitions, and checks.
 - [Dataset validation](docs/complete_journey_validation.md): source, field dictionary, known limits, and rerun steps.
+- [Implementation plan](docs/implementation_plan.md): outputs, verification, and review gates.
 - [README](README.md): project scope, analysis rules, and roadmap.

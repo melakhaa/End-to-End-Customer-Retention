@@ -31,4 +31,4 @@ python3 -m venv .venv  # Only if it doesn't already exist
 5. **Data Visualization.** Build one dashboard in Excel or Looker Studio and reconcile it with SQL.
 6. **Interpret & Make Decision.** Document findings, limitations, and evidence-backed next actions.
 
-Follow the [workflow and Python conventions](docs/workflow.md) and [data and analysis conventions](docs/data_analysis.md). No warehouse, production ETL, or Docker is needed. Keep the source file out of Git and verify original reuse terms before publishing derived artifacts.
+See the [implementation plan](docs/implementation_plan.md) for section deliverables and review gates. Follow the [workflow and Python conventions](docs/workflow.md) and [data and analysis conventions](docs/data_analysis.md). No warehouse, production ETL, or Docker is needed. Keep the source file out of Git and verify original reuse terms before publishing derived artifacts.
