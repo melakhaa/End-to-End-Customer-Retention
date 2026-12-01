@@ -2,7 +2,7 @@
 
 How soon do households shop again after their first observed purchase? This portfolio project uses dunnhumby’s *The Complete Journey* to study repeat purchases within a panel of frequent shoppers at one grocery retailer.
 
-**Status:** Basket-level cleaning is ready for review. No retention results or dashboard yet.
+**Status:** SQL repeat-rate and cohort analysis is ready for review. No dashboard yet.
 
 ## Dataset
 
@@ -26,8 +26,8 @@ python3 -m venv .venv  # Only if it doesn't already exist
 
 1. **Define the Problem — done.** Ask how soon households shop again.
 2. **Data Collection — done.** Obtain and validate the Complete Journey transaction data.
-3. **Data Cleaning — ready for review.** [Build and verify the basket-level SQLite table](docs/basket_cleaning.md).
-4. **Analyzing the Data.** Use SQL for 30-, 60-, and 90-day repeat rates and relative cohorts where supported.
+3. **Data Cleaning — done.** [Build and verify the basket-level SQLite table](docs/basket_cleaning.md).
+4. **Analyzing the Data — ready for review.** [Calculate 30-, 60-, and 90-day repeat rates and compare relative cohorts](docs/repeat_analysis.md).
 5. **Data Visualization.** Build one dashboard in Excel or Looker Studio and reconcile it with SQL.
 6. **Interpret & Make Decision.** Document findings, limitations, and evidence-backed next actions.
 

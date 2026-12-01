@@ -20,6 +20,6 @@ From the project root with the local [`.venv/`](workflow.md):
 .venv/bin/python -m nbconvert --to notebook --execute --output-dir data notebooks/retention_analysis.ipynb
 ```
 
-The command writes the executed notebook under ignored `data/` and replaces only the `baskets` table after its totals reconcile. For an interactive run, select the `.venv/` kernel and run the cells in order.
+The command writes the executed notebook under ignored `data/`, rebuilds the `baskets` table, and runs the [Step 4 analysis](repeat_analysis.md). To run only cleaning interactively, select the `.venv/` kernel and run the cells through **Save the basket table**.
 
-The paid flag is provisional. Review this table before running Step 4, where repeat rates will be compared with the all-basket definition.
+Step 4 uses the provisional paid flag and compares repeat rates with the all-basket definition.

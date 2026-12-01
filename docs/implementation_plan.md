@@ -1,6 +1,6 @@
 # Implementation Plan
 
-**Status:** Steps 1–2 are complete. **Step 3, basket-level cleaning, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
+**Status:** Steps 1–3 are complete. **Step 4, repeat-rate and cohort analysis, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
 
 ## 1. Define the Problem — complete
 
@@ -10,7 +10,7 @@ Ask how soon households in this grocery panel shop again after their first obser
 
 Obtain the original Complete Journey transaction file and confirm household linkage, basket identity, study-day coverage, and follow-up. The [validation report](complete_journey_validation.md) records the source, checks, and limits.
 
-## 3. Data Cleaning
+## 3. Data Cleaning — complete
 
 See the [cleaning review](basket_cleaning.md) for results and rerun steps.
 
@@ -21,6 +21,8 @@ See the [cleaning review](basket_cleaning.md) for results and rerun steps.
 **Review gate:** Verify key uniqueness and household/day consistency; reconcile item counts with 2,595,732 source lines and basket counts with 276,484 source baskets. Explain the 945 baskets excluded by the provisional rule and review unusual quantities without silently dropping rows. Re-running the section must not append duplicate baskets.
 
 ## 4. Analyzing the Data
+
+See the [repeat analysis review](repeat_analysis.md) for results and rerun steps.
 
 - Add reusable queries under `sql/`. Derive each household’s first qualifying study day and earliest qualifying basket on a later day. For each 30-, 60-, and 90-day window, report eligible households, returning households, and their ratio. Run the SQL from the notebook instead of reimplementing the metrics in pandas.
 - Compare the paid-basket results with an all-basket sensitivity check. Start with relative study-week cohorts; combine into four-week groups if weekly groups are too small to interpret. Compare cohorts at the same age and leave periods without full follow-up blank. Check whether the low volume at the start of the extract changes the interpretation.
