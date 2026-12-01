@@ -1,6 +1,6 @@
 # Implementation Plan
 
-**Status:** Steps 1–4 are complete. **Step 5, the Excel dashboard, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
+**Status:** All six steps are complete for local use. Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
 
 ## 1. Define the Problem — complete
 
@@ -30,7 +30,7 @@ See the [repeat analysis review](repeat_analysis.md) for results and rerun steps
 
 **Review gate:** Check rules for same-day baskets, repeats exactly on the window boundary, and follow-up ending exactly at day 711. Spot-check household histories locally against query counts. Report denominators and compare the two eligibility rules before recommending which to use.
 
-## 5. Data Visualization
+## 5. Data Visualization — complete
 
 See the [dashboard review](dashboard.md) for the workbook, checks, and rerun steps.
 
@@ -38,8 +38,12 @@ See the [dashboard review](dashboard.md) for the workbook, checks, and rerun ste
 
 **Review gate:** Reconcile displayed numbers with SQL, and verify that incomplete periods are not displayed as zero.
 
-## 6. Interpret & Make Decision
+## 6. Interpret & Make Decision — complete
 
-- Explain what the findings mean for this frequent-shopper panel, what the data cannot establish, and what the retailer could try or measure next. Add findings, limitations, recommendations, and reproducibility steps to `README.md`.
+See the [local outputs](../README.md#local-outputs), [limitations](../README.md#limitations), [recommendations](../README.md#recommendations), and [local rerun steps](../README.md#reproduce-locally).
 
 **Review gate:** Trace recommendations to the observed evidence, distinguish proposed actions from proven effects, and rerun the workflow from unchanged input. Confirm reuse terms before sharing any outputs; do not publish household identifiers or restricted data.
+
+**Local verification:** A clean workspace with a fresh `.venv/` and only the validated source CSV in `data/` rebuilt the notebook outputs and workbook. The source SHA-256 still matched the validated snapshot, and both aggregate CSVs matched the earlier run byte for byte. Dataset validation, repeat analysis checks, and workbook reconciliation passed.
+
+**Publication:** The original terms were reviewed, but [permission to share derived results](complete_journey_validation.md#reuse-and-publication) remains unconfirmed. The final findings and generated files stay local.

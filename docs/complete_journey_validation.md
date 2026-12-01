@@ -1,13 +1,19 @@
 # Step 2 Review — The Complete Journey
 
-**Decision: accept with limits for local analysis.** The file supports measuring repeat grocery shopping by household, but not true household acquisition or calendar-month cohorts. Confirm reuse terms before publishing any data or derived artifacts.
+**Decision: accept with limits for local analysis.** The file supports measuring repeat grocery shopping by household, but not true household acquisition or calendar-month cohorts. See [reuse and publication](#reuse-and-publication) before sharing any data or derived artifacts.
 
 ## Source and coverage
 
 - **Original source:** [dunnhumby — The Complete Journey](https://www.dunnhumby.com/source-files/), a panel of 2,500 frequent households with purchases at one retailer. This is not the 84.51° Complete Journey 2.0 release. Purchases elsewhere and the general shopper population are outside scope.
-- **Downloaded copy:** [Kaggle mirror, version 1](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey), `data/transaction_data.csv` only. The mirror lists Open Database and Database Contents licenses; the original download terms and applicability to published artifacts were not independently verified. Raw files stay out of Git.
+- **Downloaded copy:** [Kaggle mirror, version 1](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey), `data/transaction_data.csv` only. The mirror lists Open Database and Database Contents licenses. Raw files stay out of Git.
 - **Snapshot SHA-256:** `3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476`.
 - **Observed period:** Study days 1–711, weeks 1–102, with baskets on every intervening day. No calendar anchor is present. The first seven days have 13–44 baskets per day, compared with 363–448 in the last seven. This difference does not establish missing data, but early cohort comparisons should check sensitivity to the start of the extract. Presence of transactions does not independently prove complete capture; use the file's bounds as the panel observation window and state that assumption.
+
+## Reuse and publication
+
+The Complete Journey download form links to [dunnhumby’s Terms and Conditions](https://www.dunnhumby.com/terms-and-conditions/). Section A.1 describes limited research, personal, or non-commercial use of unmodified site documents and graphics with the legal notice intact. It reserves rights not expressly granted and does not explicitly clear redistribution of this dataset or publication of derived results. The mirror’s license label does not resolve that uncertainty.
+
+Keep the data and results local. Before sharing derived figures, a workbook, or screenshots, ask dunnhumby to confirm in writing which outputs may be shared and what conditions apply. Do not publish household identifiers.
 
 ## Field dictionary
 
