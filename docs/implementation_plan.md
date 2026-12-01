@@ -1,6 +1,6 @@
 # Implementation Plan
 
-**Status:** Steps 1–3 are complete. **Step 4, repeat-rate and cohort analysis, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
+**Status:** Steps 1–4 are complete. **Step 5, the Excel dashboard, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
 
 ## 1. Define the Problem — complete
 
@@ -20,7 +20,7 @@ See the [cleaning review](basket_cleaning.md) for results and rerun steps.
 
 **Review gate:** Verify key uniqueness and household/day consistency; reconcile item counts with 2,595,732 source lines and basket counts with 276,484 source baskets. Explain the 945 baskets excluded by the provisional rule and review unusual quantities without silently dropping rows. Re-running the section must not append duplicate baskets.
 
-## 4. Analyzing the Data
+## 4. Analyzing the Data — complete
 
 See the [repeat analysis review](repeat_analysis.md) for results and rerun steps.
 
@@ -31,6 +31,8 @@ See the [repeat analysis review](repeat_analysis.md) for results and rerun steps
 **Review gate:** Check rules for same-day baskets, repeats exactly on the window boundary, and follow-up ending exactly at day 711. Spot-check household histories locally against query counts. Report denominators and compare the two eligibility rules before recommending which to use.
 
 ## 5. Data Visualization
+
+See the [dashboard review](dashboard.md) for the workbook, checks, and rerun steps.
 
 - Build **one** dashboard in Excel or Looker Studio from aggregate query outputs. Show repeat rates and denominators, and include a cohort view only if group sizes support it.
 
