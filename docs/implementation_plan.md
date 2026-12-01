@@ -1,6 +1,6 @@
 # Implementation Plan
 
-**Status:** Steps 1–2 are complete. **Step 3, basket-level cleaning, is next.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
+**Status:** Steps 1–2 are complete. **Step 3, basket-level cleaning, is ready for review.** Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
 
 ## 1. Define the Problem — complete
 
@@ -11,6 +11,8 @@ Ask how soon households in this grocery panel shop again after their first obser
 Obtain the original Complete Journey transaction file and confirm household linkage, basket identity, study-day coverage, and follow-up. The [validation report](complete_journey_validation.md) records the source, checks, and limits.
 
 ## 3. Data Cleaning
+
+See the [cleaning review](basket_cleaning.md) for results and rerun steps.
 
 - Start `notebooks/retention_analysis.ipynb` with a cleaning section. Read the necessary columns from the unchanged `data/transaction_data.csv` with explicit types; use 64-bit basket IDs.
 - Group item lines into one row per basket with basket ID, household ID, study day, study week, item-line count, and a provisional paid-basket flag. Flag a basket only if at least one line has **both** positive quantity and positive sales. Keep the flagged and unflagged baskets in the clean table so the eligibility rule can be reviewed without rereading the raw file.
