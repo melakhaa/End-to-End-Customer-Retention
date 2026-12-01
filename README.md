@@ -55,4 +55,4 @@ Open `data/retention_dashboard.xlsx` locally. The source CSV, SQLite database, e
 5. **Data Visualization — done.** [Build and verify the local Excel dashboard](docs/dashboard.md).
 6. **Interpret & Make Decision — done.** [Summarize findings and propose next actions](#recommendations).
 
-See the [implementation plan](docs/implementation_plan.md) for section deliverables and review gates. Follow the [workflow and Python conventions](docs/workflow.md) and [data and analysis conventions](docs/data_analysis.md). No warehouse, production ETL, or Docker is needed.
+See the [implementation plan](docs/implementation_plan.md) for deliverables and checks, and [AGENTS.md](AGENTS.md#working-rules) for contributor conventions. No warehouse, production ETL, or Docker is needed.

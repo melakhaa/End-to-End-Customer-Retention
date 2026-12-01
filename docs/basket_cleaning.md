@@ -13,7 +13,7 @@ The `baskets` table has `basket_id` (64-bit integer primary key), `household_key
 
 ## Rerun
 
-From the project root with the local [`.venv/`](workflow.md):
+From the project root with the local [`.venv/`](../README.md#reproduce-locally):
 
 ```bash
 .venv/bin/python -m pip install pandas ipykernel nbconvert

@@ -8,15 +8,16 @@
 
 | Path | Purpose |
 | --- | --- |
-| `data/` | Local, ignored transaction input and generated data |
-| `docs/` | Project conventions and dataset validation |
-| `scripts/` | Reproducible dataset checks |
-| `notebooks/`, `sql/`, `dashboard/` | Planned cleaning and exploration, metric queries, and one dashboard |
+| `data/` | Ignored source CSV, generated outputs, and local findings |
+| `docs/` | Dataset validation, analysis decisions, and rerun notes |
+| `scripts/` | Validation and reconciliation checks |
+| `notebooks/`, `sql/`, `dashboard/` | Basket cleaning, repeat metrics, and the Excel dashboard |
 
-## Start here
+## Working rules
 
-- [Workflow and Python conventions](docs/workflow.md): review checkpoints, `.venv/`, and notebooks.
-- [Data and analysis conventions](docs/data_analysis.md): data handling, metric definitions, and checks.
-- [Dataset validation](docs/complete_journey_validation.md): source, field dictionary, known limits, and rerun steps.
-- [Implementation plan](docs/implementation_plan.md): outputs, verification, and review gates.
-- [README](README.md): project scope, analysis rules, and roadmap.
+- Follow the [local rerun steps](README.md#reproduce-locally) from the project root. Use `.venv/bin/python` for scripts, package installs (`-m pip`), and the notebook kernel. Keep notebook cells runnable in order and commit notebooks without stored outputs.
+- Leave the source CSV unchanged. Keep results in ignored `data/`; do not commit household identifiers or generated artifacts. Check [reuse and publication](docs/complete_journey_validation.md#reuse-and-publication) before sharing results.
+- Keep repeat metrics in `sql/`, follow the [analysis rules](README.md#analysis-rules), and run the relevant checks before committing workflow changes.
+- Keep commits focused and use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+See the [dataset validation report](docs/complete_journey_validation.md) and [implementation plan](docs/implementation_plan.md) for project decisions and verification.

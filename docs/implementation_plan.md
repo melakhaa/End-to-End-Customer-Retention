@@ -1,6 +1,6 @@
 # Implementation Plan
 
-**Status:** All six steps are complete for local use. Follow the [workflow conventions](workflow.md): use `.venv/`, show the checks for each section, and pause for review before moving on.
+**Status:** All six steps are complete for local use.
 
 ## 1. Define the Problem — complete
 
